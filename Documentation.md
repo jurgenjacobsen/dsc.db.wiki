@@ -70,20 +70,11 @@ dsc.db / Database
 
 • **connection**: `Connection`
 
-#### Inherited from
-
-[Base](Base.Base-1.md).[connection](Base.Base-1.md#connection)
-
 ___
 
 ### options
 
 • **options**: [`Options`](../interfaces/Database.Options.md)
-
-#### Inherited from
-
-[Base](Base.Base-1.md).[options](Base.Base-1.md#options)
-
 
 ___
 
