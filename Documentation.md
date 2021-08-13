@@ -373,6 +373,8 @@ Will be used on *Database.ensure* method
 
 • `Optional` **defaultData**: `any`
 
+___
+
 ### Data
 
 #### ID
