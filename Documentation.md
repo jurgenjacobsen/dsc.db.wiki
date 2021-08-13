@@ -372,3 +372,12 @@ ___
 Will be used on *Database.ensure* method
 
 • `Optional` **defaultData**: `any`
+
+### Data
+
+#### ID
+• **ID**: `string`
+
+#### data
+
+• **data**: `any`
