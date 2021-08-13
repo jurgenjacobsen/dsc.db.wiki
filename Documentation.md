@@ -76,11 +76,11 @@ ___
 
 ### state
 
-• `get` **state**(): 'DISCONNECTED' | 'CONNECTED' | 'CONNECTING' | 'DISCONNECTING' | undefined
+• `get` **state**(): `'DISCONNECTED' | 'CONNECTED' | 'CONNECTING' | 'DISCONNECTING' | undefined`
 
 #### Returns
 
-'DISCONNECTED' | 'CONNECTED' | 'CONNECTING' | 'DISCONNECTING' | undefined
+`'DISCONNECTED' | 'CONNECTED' | 'CONNECTING' | 'DISCONNECTING' | undefined`
 
 ## Methods
 
