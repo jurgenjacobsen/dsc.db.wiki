@@ -28,10 +28,6 @@ dsc.db / Database
 - [options](#Options)
 - [schema](#schema)
 
-### Accessors
-
-- [state](#state)
-
 ### Methods
 
 - [add](#add)
@@ -71,16 +67,6 @@ dsc.db / Database
 • **connection**: `Connection`
 
 ___
-
-## Accessors
-
-### state
-
-• `get` **state**(): `'DISCONNECTED' | 'CONNECTED' | 'CONNECTING' | 'DISCONNECTING' | undefined`
-
-#### Returns
-
-`'DISCONNECTED' | 'CONNECTED' | 'CONNECTING' | 'DISCONNECTING' | undefined`
 
 ## Methods
 
