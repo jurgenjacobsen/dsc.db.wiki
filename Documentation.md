@@ -76,11 +76,11 @@ ___
 
 ### state
 
-• `get` **state**(): [`ReadyState`](../modules/Base.md#readystate)
+• `get` **state**(): [`ReadyState`](#readystate)
 
 #### Returns
 
-[`ReadyState`](../modules/Base.md#readystate)
+[`ReadyState`](#readystate)
 
 ## Methods
 
@@ -103,7 +103,7 @@ ___
 
 ### all
 
-▸ **all**(`limit?`): `Promise`<[`Data`](../interfaces/Database.Data.md)[]\>
+▸ **all**(`limit?`): `Promise`<[`Data`](#Data)[]\>
 
 #### Parameters
 
@@ -113,7 +113,7 @@ ___
 
 #### Returns
 
-`Promise`<[`Data`](../interfaces/Database.Data.md)[]\>
+`Promise`<[`Data`](#Data)[]\>
 
 ___
 
@@ -293,7 +293,7 @@ ___
 
 ### raw
 
-▸ **raw**(`params`): `Promise`<[`Data`](../interfaces/Database.Data.md)[]\>
+▸ **raw**(`params`): `Promise`<[`Data`](#Data)[]\>
 
 #### Parameters
 
@@ -303,7 +303,7 @@ ___
 
 #### Returns
 
-`Promise`<[`Data`](../interfaces/Database.Data.md)[]\>
+`Promise`<[`Data`](#Data)[]\>
 
 ___
 
