@@ -25,7 +25,7 @@ dsc.db / Database
 ### Properties
 
 - [connection](#connection)
-- [options](#options)
+- [options](#Options)
 - [schema](#schema)
 
 ### Accessors
@@ -69,12 +69,6 @@ dsc.db / Database
 ### connection
 
 • **connection**: `Connection`
-
-___
-
-### options
-
-• **options**: [`Options`](../interfaces/Database.Options.md)
 
 ___
 
